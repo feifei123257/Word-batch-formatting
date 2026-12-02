@@ -1,0 +1,36 @@
+# Python / runtime temp
+__pycache__/
+*.py[cod]
+*.pyd
+.tmp/
+*.log
+
+# User-specific scheme data and Word backups
+user_schemes.json
+~$*
+*.~tmp.docx
+*.bak.docx
+
+# Generated Word/PDF outputs (do not publish test documents)
+*_排版.docx
+*_排版.pdf
+示例_未排版.docx
+
+# OS / editor temp
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+.vscode/
+.idea/
+
+# Local SSH key used only for this repository's push
+.ssh/
+
+# Local virtual environments and build output
+.venv/
+venv/
+env/
+build/
+dist/
+*.egg-info/

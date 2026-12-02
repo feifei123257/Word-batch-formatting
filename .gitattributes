@@ -1,0 +1,26 @@
+* text=auto
+.gitignore text eol=lf
+.gitattributes text eol=lf
+*.py text eol=lf
+*.md text eol=lf
+*.txt text eol=lf
+*.json text eol=lf
+
+# Keep Windows batch files byte-for-byte CRLF, including in archives
+*.bat -text
+*.cmd -text
+
+# Third-party vendor tree: preserve the package bytes exactly
+vendor/** -text
+
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.webp binary
+*.pdf binary
+*.docx binary
+*.dll binary
+*.lib binary
+*.so binary
+*.dylib binary
