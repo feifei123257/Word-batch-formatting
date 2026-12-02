@@ -5,6 +5,7 @@
 *.md text eol=lf
 *.txt text eol=lf
 *.json text eol=lf
+LICENSE text eol=lf
 
 # Keep Windows batch files byte-for-byte CRLF, including in archives
 *.bat -text

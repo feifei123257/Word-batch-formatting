@@ -173,6 +173,13 @@ Word 内置 `Title` 样式自带装饰线。勾选“去掉标题装饰线”，
 **Q：页脚已经有内容怎么办？**
 脚本会保留原有页脚内容，另起一段加页码；如果检测到已经有 `PAGE` 域，不会重复添加。
 
+## 许可证
+
+本项目使用 [MIT License](LICENSE)。
+
+第三方组件 `tkinterdnd2` 同样使用 MIT License，其许可证全文位于
+`vendor/tkinterdnd2-0.7.0.dist-info/licenses/LICENSE`。
+
 ## 文件说明
 
 ```text
@@ -181,6 +188,7 @@ make_demo_docx.py          生成未排版示例
 requirements.txt           python-docx
 启动排版助手.bat            双击启动
 安装依赖.bat                安装 python-docx
+LICENSE                    MIT 许可证
 .gitignore                 排除缓存、方案、备份和临时文件
 .gitattributes             .bat 保持 CRLF，二进制文件按 binary 处理
 vendor/                    可选拖拽支持 tkinterdnd2（MIT）
