@@ -1,5 +1,7 @@
 # Word 排版助手
 
+[简体中文](README.md) | [English](README.en.md)
+
 批量识别 Word 文档结构、统一字体字号、自动补标题、自动生成多级编号的小工具。
 界面采用左侧文件列表、右侧字号方案表、底部预览 / 批量排版的布局。
 
@@ -27,7 +29,7 @@ python -m pip install -r requirements.txt
 python word_layout_assistant.py
 ```
 
-也可以直接双击 `启动排版助手.bat`。第一次运行如果缺少 `python-docx`，脚本会提示安装。
+也可以直接双击 `启动排版助手.bat`，启动器会检测并安装缺失的 `python-docx`。直接运行 `.py` 时，请先安装 `requirements.txt`。
 
 `vendor/` 里附带了可选的 `tkinterdnd2`，用于把文件/文件夹直接拖进窗口。删掉 `vendor/` 也能运行，只是不能拖拽，改用“添加文件/添加文件夹”即可。
 
@@ -189,6 +191,8 @@ requirements.txt           python-docx
 启动排版助手.bat            双击启动
 安装依赖.bat                安装 python-docx
 LICENSE                    MIT 许可证
+README.md                  中文说明
+README.en.md               英文说明
 .gitignore                 排除缓存、方案、备份和临时文件
 .gitattributes             .bat 保持 CRLF，二进制文件按 binary 处理
 vendor/                    可选拖拽支持 tkinterdnd2（MIT）
